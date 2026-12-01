@@ -33,3 +33,11 @@ dns_records:
   - hostname: winning-horse.niyov.com
     zone_name: niyov.com
     record_type: A
+
+  - hostname: todo-list-testing.niyov.com
+    zone_name: niyov.com
+    record_type: A
+
+  - hostname: api-todo-list-testing.niyov.com
+    zone_name: niyov.com
+    record_type: A
